@@ -18,6 +18,10 @@ I study media at Communication University of Zhejiang. I build interactive 3D ex
 Trace, stamp and dye traditional Chinese patterns on virtual leather.<br>
 [Play in English ↗](https://codyhongg.github.io/KEXIN/?lang=en) · [中文试玩](https://codyhongg.github.io/KEXIN/) · [Download](https://github.com/CodyHongg/KEXIN/releases/latest)
 
+**[CodyMotion](https://github.com/CodyHongg/CodyMotion)**  `Python` `C++` `FFmpeg`<br>
+Turn a script into a vertical 3D explainer with four robot presenters on macOS.<br>
+[Watch the demo ↗](https://codyhongg.github.io/CodyMotion/) · [Get the source](https://github.com/CodyHongg/CodyMotion/releases/latest)
+
 **Penguin Studio**  `Python`<br>
 Turn story ideas into scripts and rough cuts for short videos.
 
