@@ -2,6 +2,8 @@
 
 ## Hey, I'm Luoming 👋
 
+![Creative technologist · Interactive 3D · AI and video tools](./typing.gif)
+
 🎓 I'm a media student at Communication University of Zhejiang. I explore the intersection of technology, art and storytelling.
 
 - 🧠 I build AI workflows for creators, from choosing a story to assembling a first cut.
@@ -13,10 +15,10 @@
 
 | Area | Tools |
 | --- | --- |
-| Languages | `Python` · `JavaScript` · `HTML` · `CSS` |
-| Creative | `Three.js` · `WebGL` · `Blender` |
-| AI | `Codex` · `Claude` · `Tripo AI` |
-| Video | `FFmpeg` · `CapCut` · `Jianying` |
+| **Languages** | ![Python, JavaScript, HTML, CSS](./languages.svg) |
+| **Creative** | ![Three.js, WebGL, Blender](./creative.svg) |
+| **AI** | ![Codex, Claude, Tripo AI](./ai.svg) |
+| **Video** | ![FFmpeg, CapCut, Jianying](./video.svg) |
 
 ## 🚀 Featured Projects
 
