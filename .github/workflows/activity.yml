@@ -1,0 +1,37 @@
+name: Profile activity
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 1 * * *'
+permissions:
+  contents: write
+concurrency: profile-activity
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Render public activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/activity.py
+      - name: Publish generated SVGs
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if git ls-remote --exit-code --heads origin generated; then
+            git fetch origin generated
+            git switch -c generated FETCH_HEAD
+          else
+            git switch --orphan generated
+          fi
+          mv rendered/*.svg .
+          git add activity.svg streak.svg calendar.svg snake.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public profile activity"
+            git push origin HEAD:generated
+          fi
