@@ -2,31 +2,36 @@
 
 ## Hey, I'm Luoming 👋
 
-![Creative technologist · Interactive 3D · AI and video tools](./typing.gif)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./typing-still.png">
+  <source media="(max-width: 767px)" srcset="./typing-small.gif">
+  <img src="./typing.gif" alt="Creative technologist · Interactive 3D · AI tools for creators">
+</picture>
 
-🎓 I'm a media student at Communication University of Zhejiang. I explore the intersection of technology, art and storytelling.
-
-- 🧠 I build AI workflows for creators, from choosing a story to assembling a first cut.
-- 🎮 I turn hands-on crafts into interactive 3D experiences.
-- 🎬 I automate repetitive editing tasks like fitting subtitles into a vertical frame.
-- 🌱 I'm currently exploring AI agents and creative coding.
-
-## ⚡ Tech Stack
-
-| Area | Tools |
-| --- | --- |
-| **Languages** | ![Python, JavaScript, HTML, CSS](./languages.svg) |
-| **Creative** | ![Three.js, WebGL, Blender](./creative.svg) |
-| **AI** | ![Codex, Claude, Tripo AI](./ai.svg) |
-| **Video** | ![FFmpeg, CapCut, Jianying](./video.svg) |
+I study media at Communication University of Zhejiang. I build interactive 3D experiences and tools for video creators.
 
 ## 🚀 Featured Projects
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| 🐉 **刻·心 · LeatherCraft 3D** | Lets players trace, stamp and dye traditional Chinese patterns on virtual leather. | Three.js |
-| 🐧 **Penguin Studio** | Helps creators turn story ideas into short videos with AI-assisted scripting and editing. | Python |
-| 🌐 **Matrix V2** | Prototypes a shared dashboard for scheduling content across multiple social accounts. | JavaScript |
-| 🎬 **CaptionFit** | Measures Chinese subtitles to choose font sizes and line breaks for narrow screens. | Python · Pillow |
+**刻·心 · LeatherCraft 3D**  `Three.js`<br>
+Trace, stamp and dye traditional Chinese patterns on virtual leather.
+
+**Penguin Studio**  `Python`<br>
+Turn story ideas into scripts and rough cuts for short videos.
+
+**Matrix V2**  `JavaScript`<br>
+A dashboard prototype for scheduling posts across social accounts.
+
+**CaptionFit**  `Python` `Pillow`<br>
+Fit Chinese subtitles to narrow screens with automatic sizing and line breaks.
+
+## ⚡ Tech Stack
+
+**Languages & 3D**
+
+<img src="./tools/python.svg" height="38" alt="Python"> <img src="./tools/javascript.svg" height="38" alt="JavaScript"> <img src="./tools/html.svg" height="38" alt="HTML"> <img src="./tools/css.svg" height="38" alt="CSS"> <img src="./tools/threejs.svg" height="38" alt="Three.js"> <img src="./tools/webgl.svg" height="38" alt="WebGL"> <img src="./tools/blender.svg" height="38" alt="Blender">
+
+**AI & Video**
+
+<img src="./tools/codex.svg" height="38" alt="Codex"> <img src="./tools/claude.svg" height="38" alt="Claude"> <img src="./tools/tripo-ai.svg" height="38" alt="Tripo AI"> <img src="./tools/ffmpeg.svg" height="38" alt="FFmpeg"> <img src="./tools/capcut.svg" height="38" alt="CapCut"> <img src="./tools/jianying.svg" height="38" alt="Jianying">
 
 <sub>Banner artwork generated with AI · Typography added separately.</sub>
