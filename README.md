@@ -12,8 +12,9 @@ I study media at Communication University of Zhejiang. I build interactive 3D ex
 
 ## 🚀 Featured Projects
 
-**刻·心 · LeatherCraft 3D**  `Three.js`<br>
-Trace, stamp and dye traditional Chinese patterns on virtual leather.
+**[刻·心 · KEXIN](https://github.com/CodyHongg/KEXIN)**  `Three.js`<br>
+Trace, stamp and dye traditional Chinese patterns on virtual leather.<br>
+[Play in English ↗](https://codyhongg.github.io/KEXIN/?lang=en) · [中文试玩](https://codyhongg.github.io/KEXIN/) · [Download](https://github.com/CodyHongg/KEXIN/releases/latest)
 
 **Penguin Studio**  `Python`<br>
 Turn story ideas into scripts and rough cuts for short videos.
